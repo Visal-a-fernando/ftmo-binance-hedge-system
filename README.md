@@ -50,4 +50,4 @@ portfolio/reference piece, not a turnkey money-maker.
 
 ## License
 
-MIT — see `LICENSE`.
+MIT - see `LICENSE`.
